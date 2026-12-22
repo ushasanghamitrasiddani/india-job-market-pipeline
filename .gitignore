@@ -11,3 +11,5 @@ __pycache__/
 
 # OS files
 .DS_Store
+# Raw API snapshots
+data/raw/
