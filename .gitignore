@@ -1,0 +1,13 @@
+# Virtual environment
+venv/
+
+# Secrets
+.env
+
+# Python cache & logs
+__pycache__/
+*.pyc
+*.log
+
+# OS files
+.DS_Store
