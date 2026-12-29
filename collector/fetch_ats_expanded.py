@@ -14,12 +14,14 @@ load_dotenv()
 GREENHOUSE_COMPANIES = [
     "stripe", "databricks", "rubrik", "coinbase", "robinhood",
     "elastic", "confluent", "mongodb", "figma", "notion",
-    "razorpay", "groww", "swiggy", "airbnb", "cloudflare"
+    "razorpay", "groww", "swiggy", "airbnb", "cloudflare",
+     "inmobi", "druva", "hackerrank", "glance", "netskope",
+    "sumologic", "zscaler", "okta", "purestorage"
 ]
 
 LEVER_COMPANIES = [
-    "cred", "meesho", "atlassian", "netflix", "palantir",
-    "lever", "paytm", "zeta", "browserstack", "harness"
+    "cred", "meesho",
+     "paytm", "zeta", "fampay"
 ]
 
 CITY_KEYWORDS = [
