@@ -16,7 +16,9 @@ GREENHOUSE_COMPANIES = [
     "elastic", "confluent", "mongodb", "figma", "notion",
     "razorpay", "groww", "swiggy", "airbnb", "cloudflare",
      "inmobi", "druva", "hackerrank", "glance", "netskope",
-    "sumologic", "zscaler", "okta", "purestorage"
+    "sumologic", "zscaler", "okta", "purestorage",
+    "myntra", "coforge", "livecareer", "orioninnovation",
+    "phdata", "castaigroupinc", "alphagrepsecurities"
 ]
 
 LEVER_COMPANIES = [
